@@ -39,6 +39,8 @@ A living reading list of interesting papers
 
 [Notes on a Path to AI Assistance in Mathematical Reasoning](https://arxiv.org/abs/2310.02896)
 
+[Main Lectures - ETHZ Robot Learning Course](https://www.youtube.com/playlist?list=PLPU18BnWYUZJx3_d901-GD6BGpeWwE2vx)
+
 ## Links
 
 https://transformer-circuits.pub/2026/workspace/index.html
