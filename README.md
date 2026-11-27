@@ -90,6 +90,7 @@ https://www.neuronpedia.org/qwen3.6-27b/jlens?shareId=cmuyz763o0001182xcprl8ar8
 
 ## 0. Start here: the J-space paper
 
+[Model Carving: Training Transformers That Optimize Their Own Topology](https://arxiv.org/abs/2611.27962)
 
 
 - [ ] [A Mathematical Theory of the Jacobian Lens](https://arxiv.org/abs/2610.31955)
