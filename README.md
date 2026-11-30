@@ -59,6 +59,8 @@ https://www.neuronpedia.org/qwen3.6-27b/jlens?shareId=cmuyz763o0001182xcprl8ar8
 [J-Anchor: Defending Against Prefill Attacks via J-Space Selective Refusal Restoration](https://arxiv.org/abs/2611.01342)
 
 
+["No-one was close to solving The Riemann Hypothesis" - Numberphile](https://www.youtube.com/watch?v=FMJrEzK1wz4)
+
 
 ### Entry template
 
